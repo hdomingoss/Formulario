@@ -1,0 +1,29 @@
+*{
+    padding: 0%;
+}
+body{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: gray;
+}
+
+header{
+    text-align: center;
+   
+}
+i{
+    font-size: x-large;
+}
+
+.formulario{
+    margin-left: 2rem;
+    margin-right: 2rem;
+    border-style: dotted;
+    padding: 1rem;
+
+}
+input{
+    margin-bottom: 1rem;
+    padding: 0.2rem;
+    display: block;
+    width: 100%;
+}
